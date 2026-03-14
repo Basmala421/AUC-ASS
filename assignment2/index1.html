@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Form No Color</title>
+</head>
+<body>
+
+    <form>
+        
+        <h2>Personal Data</h2>
+        <h3>- Your Name -</h3>
+        
+        <p>
+            <label for="fname">first name :</label>
+            <input type="text" id="fname" name="fname" value="Hager">
+        </p>
+        
+        <p>
+            <label for="sname">second name :</label>
+            <input type="text" id="sname" name="sname" value="Ahmed">
+        </p>
+
+        <p>
+            <label for="phone">your phone :</label>
+            <input type="text" id="phone" name="phone">
+        </p>
+        
+        <p>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email">
+        </p>
+        
+        <p>
+            <label for="password">Password :</label>
+            <input type="password" id="password" name="password">
+        </p>
+
+        <p>
+            Gender :
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">female</label>
+        </p>
+
+        <p>
+            favarate Color :
+            <input type="checkbox" id="red" name="color" value="Red">
+            <label for="red">Red</label>
+            <input type="checkbox" id="green" name="color" value="Green">
+            <label for="green">Green</label>
+        </p>
+
+        <label for="city-select">Select City/Country:</label>
+        <p>Cairo</p>
+        <select id="city-select" name="city">
+            <option value="Cairo" selected>Cairo</option>
+            <option value="Egypt">Egypt</option>
+            <option value="Giza">Giza</option>
+            <option value="Alexandria">Alexandria</option>
+            <option value="KSA" disabled>---- Saudi Arabia ----</option>
+            <option value="Mecca">Mecca</option>
+            <option value="Riyadh">Riyadh</option>
+            <option value="Madina">Madina El Monawra</option>
+            <option value="UAE" disabled>---- UAE ----</option>
+            <option value="AbuDhabi">Emirate of Abu Dhabi</option>
+            <option value="Dubai">Emirate of Dubai</option>
+            <option value="Sharjah">Emirate of Sharjah</option>
+        </select>
+        
+        <br><br>
+
+        <input type="submit" value="Submit">
+        
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,451 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url("../image/3 (2).jpg") center / cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.content {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.content h3 {
+  font-size: 24px;
+}
+
+.content h1 {
+  font-size: 60px;
+  color: #ff305b;
+  margin: 15px 0;
+}
+
+/* Typing Effect */
+.typing {
+  font-size: 26px;
+  font-weight: normal;
+  color: white;
+}
+
+/* النص المتحرك */
+.typing::after {
+  content: "Professional Web Developer";
+  display: inline-block;
+
+  overflow: hidden;
+  white-space: nowrap;
+
+  width: 0;
+  border-right: 3px solid white;
+
+  animation: typing 4s steps(25, end) infinite,
+             blink 0.7s step-end infinite;
+}
+
+/* كتابة ومسح */
+@keyframes typing {
+  0%   { width: 0; }
+  50%  { width: 22ch; }
+  100% { width: 0; }
+}
+
+/* الكيرسر */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+
+
+.about {
+  padding: 80px 0;
+}
+
+.about-container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Image Section */
+.about-img {
+  width: 40%;
+}
+
+.img-frame {
+  position: relative;
+  width: 360px;
+  height: 440px;
+  border: 8px solid #333;
+}
+
+.img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+/* Overlay */
+.img-frame .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 20px;
+  left: 20px;
+
+  background: rgba(0, 0, 0, 0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: translateY(100%);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+
+.img-frame:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Social Icons */
+.social a {
+  color: white;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+
+.social a:hover {
+  color: #ff305b;
+}
+
+.services {
+  padding: 80px 0;
+  background-color: #f5f5f5;
+}
+
+.services .row {
+  display: flex;
+  gap: 30px;
+  text-align: center;
+}
+
+.service-card {
+  background: transparent;
+  padding: 40px 25px;
+  border-radius: 8px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.service-card i {
+  font-size: 35px;
+  color: #ff305b;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* الشكل الافتراضي للكارت اللي في النص */
+.service-card.active,
+.service-card:hover {
+  background-color: #fff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  transform: translateY(-8px);
+}
+
+.portfolio {
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* ===== Header ===== */
+.section-header h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.section-header .lines {
+  margin: 15px auto 40px;
+  width: 80px;
+}
+
+.section-header .lines span {
+  display: block;
+  height: 1px;
+  background-color: #ff305b;
+  margin: 5px auto;
+}
+
+.section-header .lines span:nth-child(2) {
+  width: 40px;
+}
+
+/* ===== Tabs ===== */
+.portfolio-tabs {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  padding: 0;
+}
+
+.portfolio-tabs li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.portfolio-tabs li.active {
+  color: #ff305b;
+}
+
+/* ===== Images ===== */
+.portfolio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.portfolio-item {
+  width: calc(33.333% - 17px);
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-item img {
+  width: 100%;
+  display: block;
+}
+
+/* Overlay */
+.portfolio-item .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.portfolio-item .overlay i {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  color: #ff305b;
+  font-size: 22px;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+
+.counter {
+  background-color: #f1f1f1;
+  padding: 80px 0;
+}
+
+/* wrapper بديل للـ container */
+.stats-wrapper {
+  width: 85%;
+  margin: auto;
+}
+
+.counter-row {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.counter-item {
+  width: 22%;
+}
+
+.counter-item i {
+  font-size: 30px;
+  color: #ff305b;
+  margin-bottom: 15px;
+}
+
+.counter-item h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.counter-item p {
+  color: #555;
+  font-size: 16px;
+}
+
+
+/* Content */
+.about-content {
+  width: 60%;
+}
+
+.about-content h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.about-content h2 span {
+  color: #ff305b;
+  font-weight: bold;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  border-bottom: 1px dashed #999;
+  padding-bottom: 20px;
+}
+
+/* Info */
+.info {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 30px;
+}
+
+.info ul {
+  list-style: none;
+}
+
+.info ul li {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Buttons */
+.buttons .btn {
+  display: inline-block;
+  background: #ff305b;
+  color: white;
+  padding: 12px 22px;
+  margin-right: 10px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.buttons .btn:hover {
+  background: #e62e52;
+}
+
+
+.contact {
+  padding: 80px 0;
+}
+
+.contact-container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+/* ===== العنوان ===== */
+.contact-title {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.line {
+  width: 160px;
+  height: 1px;
+  background: #ff305b;
+  margin: 15px auto 50px;
+  position: relative;
+}
+
+.line::before,
+.line::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 1px;
+  background: #ff305b;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.line::before { top: -6px; }
+.line::after  { top: 6px; }
+
+/* ===== الفورم ===== */
+.contact-form {
+  width: 70%;
+  margin: auto;
+  text-align: left;
+}
+
+/* Name + Email */
+.row input {
+  width: 48%;
+  padding: 12px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.row input:first-child {
+  margin-right: 3%;
+}
+
+/* Subject & Message */
+.subject,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  height: 160px;
+  resize: none;
+}
+
+/* Button */
+button {
+  background: #ff305b;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+}

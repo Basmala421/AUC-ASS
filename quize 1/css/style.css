@@ -1,0 +1,19 @@
+body {
+ 
+  background-color: lightpink pink;
+}
+
+.container {
+  width: 70%;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border: 2px solid #ccc;
+}
+
+h1 {
+  background-color: #cfa5a5;
+  padding: 10px;
+  display: inline-block;
+}
+

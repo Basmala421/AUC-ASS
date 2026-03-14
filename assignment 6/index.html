@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travela</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar navbar-expand-lg sticky-top px-4 py-3">
+  <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+    <i class="fas fa-map-marker-alt logo-icon"></i>
+    <span>Travela</span>
+  </a>
+  <div class="navbar-nav ms-auto align-items-center gap-1">
+    <a class="nav-link active" href="#">Home</a>
+    <a class="nav-link" href="#">About</a>
+    <a class="nav-link" href="#">Services</a>
+    <a class="nav-link" href="#">Packages</a>
+    <a class="nav-link" href="#">Blog</a>
+    <a class="nav-link" href="#">Pages <i class="fas fa-caret-down" style="font-size:.7rem"></i></a>
+    <a class="nav-link" href="#">Contact</a>
+    <a href="#" class="btn btn-book ms-3">Book Now</a>
+  </div>
+</nav>
+
+<!-- ══════════ 1. HERO SECTION ══════════ -->
+<section class="hero" id="heroSection">
+  <!-- slides -->
+  <div class="hero-slide slide-1 active"></div>
+  <div class="hero-slide slide-2"></div>
+  <div class="hero-slide slide-3"></div>
+
+  <!-- content (always on top) -->
+  <div class="hero-content">
+    <p class="tag">Explore the World</p>
+    <h1 id="heroTitle">Find Your Perfect Tour At Travel</h1>
+    <p id="heroDesc">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+    <a href="#" class="btn btn-discover">Discover Now</a>
+  </div>
+
+  <!-- arrows -->
+  <div class="hero-arrow prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></div>
+  <div class="hero-arrow next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></div>
+
+  <!-- dots -->
+  <div class="hero-dots" id="heroDots">
+    <span class="active" onclick="goToSlide(0)"></span>
+    <span onclick="goToSlide(1)"></span>
+    <span onclick="goToSlide(2)"></span>
+  </div>
+</section>
+
+<!-- ══════════ SEARCH BAR ══════════ -->
+<div class="search-wrap">
+  <div class="row">
+    <div class="col-lg-9 col-12">
+      <input type="text" placeholder="Eg: Thailand" class="form-control"/>
+    </div>
+    <div class="col-lg-3 col-12 mt-3 mt-lg-0">
+      <button class="btn btn-search w-100">Search</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 2. ABOUT US SECTION ══════════ -->
+<section class="about-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <!-- Image side -->
+      <div class="col-lg-5">
+        <div class="about-img-wrap">
+          <img src="image/about-img.jpg" alt="About Us" class="img-main">
+        </div>
+      </div>
+
+      <!-- Text side -->
+      <div class="col-lg-7">
+        <p class="section-tag">About Us</p>
+        <h2>Welcome to <span>Travela</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, doloribus sunt dicta, officia voluptatibus libero necessitatibus natus impedit quam ullam assumenda? Id atque iste consectetur. Commodi odit ab saepe!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium quos voluptatem suscipit neque enim, doloribus ipsum rem eos distinctio, dignissimos nisi saepe nulla? Libero numquam perferendis provident placeat molestiae quia?</p>
+
+        <ul class="feature-list">
+          <li><i class="fas fa-arrow-right"></i> First Class Flights</li>
+          <li><i class="fas fa-arrow-right"></i> 5 Star Accommodations</li>
+          <li><i class="fas fa-arrow-right"></i> 150 Premium City Tours</li>
+          <li><i class="fas fa-arrow-right"></i> Handpicked Hotels</li>
+          <li><i class="fas fa-arrow-right"></i> Latest Model Vehicles</li>
+          <li><i class="fas fa-arrow-right"></i> 24/7 Service</li>
+        </ul>
+
+        <a href="#" class="btn btn-readmore">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ 3. SERVICES SECTION ══════════ -->
+<section class="services-section">
+  <div class="container">
+    <p class="section-tag">Services</p>
+    <h2>Our Services</h2>
+
+    <div class="row g-4">
+      <!-- Row 1 -->
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>WorldWide Tours</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-globe svc-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>WorldWide Tours</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-globe svc-icon"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Hotel Reservation</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-building svc-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Hotel Reservation</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-building svc-icon"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Travel Guides</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-users svc-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Travel Guides</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-users svc-icon"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Event Management</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-cog svc-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="svc-card">
+          <div class="svc-card-inner">
+            <div class="svc-text">
+              <h5>Event Management</h5>
+              <p>Dolor sit amet consectetur adipisicing elit. Non alias eum, suscipit expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur voluptate rem reiciendis, omnis sequi harum earum.</p>
+            </div>
+            <i class="fas fa-cog svc-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="btn btn-svcmore">Service More</a>
+  </div>
+</section>
+
+<!-- ══════════ 4. POPULAR DESTINATION SECTION ══════════ -->
+<section class="destination-section">
+  <div class="container">
+    <p class="section-tag">DESTINATION</p>
+    <h2>Popular Destination</h2>
+
+    <!-- Filter Buttons -->
+    <div class="dest-filters">
+      <button class="dest-filter-btn active">All</button>
+      <button class="dest-filter-btn">USA</button>
+      <button class="dest-filter-btn">Canada</button>
+      <button class="dest-filter-btn">Europe</button>
+      <button class="dest-filter-btn">China</button>
+      <button class="dest-filter-btn">Singapore</button>
+    </div>
+
+    <!-- Destination Cards -->
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-1.jpg');">
+          <div class="dest-card-badge">
+            <i class="fas fa-camera"></i> 20 Photos
+          </div>
+          <div class="dest-card-zoom">
+            <i class="fas fa-plus"></i>
+          </div>
+          <div class="dest-card-content">
+            <h4>New York City</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-2.jpg');">
+          <div class="dest-card-content">
+            <h4>Las Vegas</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-9.jpg');">
+          <div class="dest-card-content">
+            <h4>Los Angeles</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-4.jpg');">
+          <div class="dest-card-content">
+            <h4>San Francisco</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-5.jpg');">
+          <div class="dest-card-content">
+            <h4>Washington DC</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="dest-card" style="background-image: url('image/destination-6.jpg');">
+          <div class="dest-card-content">
+            <h4>Miami</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 5. EXPLORE TOUR SECTION ══════════ -->
+<section class="explore-section">
+  <div class="container">
+    <p class="section-tag">EXPLORE TOUR</p>
+    <h2>The World</h2>
+    <p class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum tempore nam, architecto doloremque velit explicabo? Voluptate sunt eveniet fuga eligendi! Expedita laudantium fugiat corrupti eum cum repellat a laborum quasi.</p>
+
+    <!-- Tour Category Buttons -->
+    <div class="tour-category-btns">
+      <button class="tour-cat-btn active">National Tour Category</button>
+      <button class="tour-cat-btn">International tour Category</button>
+    </div>
+
+    <!-- Tour Cards -->
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/explore-tour-1.jpg');">
+          <div class="tour-card-content">
+            <h4>Weekend Tour</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/explore-tour-2.jpg');">
+          <div class="tour-card-badge cyan">15% Off</div>
+          <div class="tour-card-content">
+            <h4>Holiday Tour</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/explore-tour-3.jpg');">
+          <div class="tour-card-content">
+            <h4>Road Trip</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/explore-tour-4.jpg');">
+          <div class="tour-card-content">
+            <h4>Historical Trip</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/explore-tour-5.jpg');">
+          <div class="tour-card-badge yellow">50% Off</div>
+          <div class="tour-card-content">
+            <h4>Family Tour</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="tour-card" style="background-image: url('image/packages-3.jpg');">
+          <div class="tour-card-content">
+            <h4>Beach Tour</h4>
+            <a href="#">View All Place <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 6. PACKAGES SECTION ══════════ -->
+<section class="packages-section">
+  <div class="container">
+    <p class="section-tag">PACKAGES</p>
+    <h2>Awesome Packages</h2>
+
+    <!-- Carousel Controls -->
+    <div class="pkg-controls">
+      <div class="pkg-arrow"><i class="fas fa-arrow-left"></i></div>
+      <div class="pkg-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+
+    <!-- Package Cards -->
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="pkg-card">
+          <div class="pkg-img-wrap" style="background-image: url('image/packages-3.jpg');">
+            <div class="pkg-price">$549.00</div>
+            <div class="pkg-info-bar">
+              <div class="pkg-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Venice - Italy</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-calendar"></i>
+                <span>3 days</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-user"></i>
+                <span>2 Person</span>
+              </div>
+            </div>
+          </div>
+          <div class="pkg-content">
+            <span class="badge">HOTEL DEALS</span>
+            <h4>Discover Japan</h4>
+            <div class="pkg-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt nemo quia quae illum aperiam fugiat voluptatem repellat</p>
+            <div class="pkg-actions">
+              <button class="pkg-btn pkg-btn-secondary">Read More</button>
+              <button class="pkg-btn pkg-btn-primary">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="pkg-card">
+          <div class="pkg-img-wrap" style="background-image: url('image/packages-1.jpg');">
+            <div class="pkg-price">$649.00</div>
+            <div class="pkg-info-bar">
+              <div class="pkg-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Thailand</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-calendar"></i>
+                <span>3 days</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-user"></i>
+                <span>2 Person</span>
+              </div>
+            </div>
+          </div>
+          <div class="pkg-content">
+            <span class="badge">HOTEL DEALS</span>
+            <h4>Thailand Trip</h4>
+            <div class="pkg-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt nemo quia quae illum aperiam fugiat voluptatem repellat</p>
+            <div class="pkg-actions">
+              <button class="pkg-btn pkg-btn-secondary">Read More</button>
+              <button class="pkg-btn pkg-btn-primary">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="pkg-card">
+          <div class="pkg-img-wrap" style="background-image: url('image/packages-4.jpg');">
+            <div class="pkg-price">$349.00</div>
+            <div class="pkg-info-bar">
+              <div class="pkg-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Venice - Italy</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-calendar"></i>
+                <span>3 days</span>
+              </div>
+              <div class="pkg-info-item">
+                <i class="fas fa-user"></i>
+                <span>2 Person</span>
+              </div>
+            </div>
+          </div>
+          <div class="pkg-content">
+            <span class="badge">HOTEL DEALS</span>
+            <h4>Venice - Italy</h4>
+            <div class="pkg-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt nemo quia quae illum aperiam fugiat voluptatem repellat</p>
+            <div class="pkg-actions">
+              <button class="pkg-btn pkg-btn-secondary">Read More</button>
+              <button class="pkg-btn pkg-btn-primary">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 7. GALLERY SECTION ══════════ -->
+<section class="gallery-section">
+  <div class="container">
+    <p class="section-tag">OUR GALLERY</p>
+    <h2>Tourism & Traveling Gallery.</h2>
+    <p class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum tempore nam, architecto doloremque velit explicabo? Voluptate sunt eveniet fuga eligendi! Expedita laudantium fugiat corrupti eum cum repellat a laborum quasi.</p>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters">
+      <button class="gallery-filter-btn active">All</button>
+      <button class="gallery-filter-btn">World tour</button>
+      <button class="gallery-filter-btn">Ocean Tour</button>
+      <button class="gallery-filter-btn">Summer Tour</button>
+      <button class="gallery-filter-btn">Sport Tour</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+      <!-- Gallery Images -->
+      <div class="gallery-item" style="background-image: url('image/gallery-1.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-2.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-3.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-4.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-5.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-6.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-7.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-8.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-9.jpg');"></div>
+      <div class="gallery-item" style="background-image: url('image/gallery-10.jpg');"></div>
+    </div>
+  </div>
+</section>
+<!-- ══════════ SCRIPTS ══════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+  // ── Slider Logic ──
+  let current = 0;
+  const slides = document.querySelectorAll('.hero-slide');
+  const dots   = document.querySelectorAll('.hero-dots span');
+
+  const heroTexts = [
+    { title: 'Find Your Perfect Tour At Travel',  desc: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s.' },
+    { title: 'Discover Amazing Destinations',    desc: 'Explore breathtaking landscapes and vibrant cultures around the globe. Let us craft the perfect adventure just for you.' },
+    { title: 'Your Dream Vacation Awaits',       desc: 'From tropical beaches to snow-capped mountains, we bring you the best travel experiences the world has to offer.' }
+  ];
+
+  function updateSlider() {
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    dots.forEach((d, i)  => d.classList.toggle('active', i === current));
+    document.getElementById('heroTitle').textContent = heroTexts[current].title;
+    document.getElementById('heroDesc').textContent  = heroTexts[current].desc;
+  }
+
+  function changeSlide(dir) {
+    current = (current + dir + slides.length) % slides.length;
+    updateSlider();
+  }
+
+  function goToSlide(idx) {
+    current = idx;
+    updateSlider();
+  }
+
+  // auto-play every 5s
+  setInterval(() => changeSlide(1), 5000);
+</script>
+</body>
+</html>

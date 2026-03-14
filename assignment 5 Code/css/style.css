@@ -1,0 +1,258 @@
+/* generla style */
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+:root{
+    --base-color: #ff0000;
+    --header-color: #f44336;
+    --font-family: "Poppins", sans-serif;
+}
+.container{
+    width: 80%;
+    padding: 50px;
+    margin-left: 20%;
+
+}
+/* end general style */
+header{
+    font-size: 30px;
+    font-family: var(--font-family);
+    width: 80%;
+    padding-left: 50px;
+    padding-top: 70px;
+    margin-left: 20%;
+}
+/* start nav bar */
+nav{
+    width: 20%; 
+    background-color: var(--header-color);
+    height: 100vh;
+    position: fixed;   
+}
+nav p{
+    margin-top: 90px;
+    padding: 8px 16px;
+    color: white;
+    font-family: var(--font-family);
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 20px;
+    line-height: 30px;
+}
+nav .links{
+    margin-top: 90px;
+    margin-left: 20px;
+}
+nav .links a{
+    display: block;
+    text-align: left;
+    text-decoration: none;
+    color: white;
+    font-family: var(--font-family);
+    font-weight: bold;
+    font-size: 20px;
+    width: 100%;
+    padding: 8px 18px;
+}
+nav .links a:hover{
+    background-color: white;
+    color: black;
+    width: 90%;
+}
+/* section 1 (showcase) */
+.general-header{
+    color: var(--header-color);
+    font-family: var(--font-family);
+    font-size: 48px;
+    position: relative;
+}
+.general-header::after{
+    content: "";
+    background-color: var(--base-color);
+    width: 100px;
+    height: 10px;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+/* image style */
+.showcase .imag{
+   margin-top: 70px;
+}
+.imag img{
+    float: left;
+    width: calc(100%/2);
+    padding: 10px;
+    opacity: 0.6;
+}
+.imag img:hover{
+     opacity: 1;
+}
+.clr{
+    clear: both;
+}
+/* section2 (services) */
+.Services p{
+    padding-top: 50px;
+    font-family: var(--font-family);
+    line-height: 1.5;
+    font-size: 16px;
+}
+/* section3 (designer) */
+.designers .text .text-1{
+    padding-top: 50px;
+    font-family: var(--font-family);
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.designers .designer-info{
+    /* width: 80%; */
+    /* margin: auto; */
+}
+.designer-info h3{
+    margin: 20px 0 10px;
+}
+.designer-info .info{
+    /* width: 33%; */
+    /* display: inline-block; */
+    float: left;
+    width: calc(100%/3);
+     padding: 10px;
+     /* background-color: #ece8e8;; */
+}
+ .designer-info .info img{
+    width: 100%;
+    height: 100%;
+ }
+ .designer-info .info p{
+    margin: 10px 0;
+    font-size: 24px;
+    font-family: var(--font-family);
+ }
+ .designer-info .info span{
+    color: #5e5b5b;
+    font-size: 16px;
+    margin: 16px 0 ;
+ }
+ .designer-info .info .t-1{
+    margin: 16px 0;
+    font-size: 16px;
+    line-height: 25px;
+    font-family: var(--font-family);
+ }
+.clr{
+    clear: both;
+}
+/* section4 (packges) */
+.packages p{
+    margin: 50px 0;
+    font-size: 16px;
+    line-height: 25px;
+    font-family: var(--font-family);
+ }
+ .packages div{
+    float: left;
+    width: calc(100%/2);
+    padding: 20px 20px 0;
+    text-align: center;
+    border-color: #ccc;
+    background-color: #ffffff;
+ }
+ .packages ul li{
+    list-style: none;
+    text-decoration: none;
+    font-family: var(--font-family);
+    font-size: 18px;
+    padding: 16px 16px 18px;
+   border-bottom: 1px solid #ddd;
+ }
+ .packages ul .butt{
+    border-bottom: none;
+ }
+ .packages ul li span{
+    color: #929292;
+    font-size: 16px;
+    line-height: 1.5;
+ }
+ .packages .basic ul .Basic{
+    background-color: #616161;
+    color: white;
+    font-size: 24px;
+    padding: 32px 0 ;
+ }
+ .packages .pro ul .Proo{
+    background-color: var(--header-color);
+    color: white;
+    font-size: 24px;
+    padding: 32px 0 ;
+ }
+ .packages .basic ul button{
+    padding: 14px 0 24px;
+    width: 109px;
+    height: 48px;
+    border: none;
+    background-color: white;
+    font-family: var(--font-family);
+    font-size: 18px;
+ }
+ .packages .pro ul button{
+    padding: 14px 0 24px;
+    width: 109px;
+    height: 48px;
+    border: none;
+    background-color: var(--header-color);
+    font-family: var(--font-family);
+    font-size: 18px;
+    color: white;
+ }
+ .packages ul button:hover{
+    background-color: black;
+    color: white;
+ }
+ .clr1{
+    clear: both;
+ }
+/* section5 (cintent) */
+.contact{
+    margin-top: 300px;
+    padding-top: 300px;
+}
+.contact p{
+    padding-top: 50px;
+    margin: 16px 0;
+    font-family: var(--font-family);
+    font-size: 16px;
+}
+.contact  label{
+    display: block;
+    font-family: var(--font-family);
+    font-size: 16px;
+    padding-bottom: 5px;
+}
+.contact  input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #ccc;
+    padding: 8px;
+} .contact div{
+    margin-bottom: 20px;
+}
+.contact .submit input{
+    background-color: var(--header-color);
+    color: white;
+    padding: 12px 24px;
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-family: var(--font-family);
+    text-align: center;
+    border: none;
+}
+.contact .submit input:hover{
+    background-color: rgb(209, 209, 209);
+    color: black;
+}

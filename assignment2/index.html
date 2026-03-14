@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>HTML Assignment 2 Form</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f0f0;">
+
+    <div style="width: 700px; margin: 50px auto; border: 1px solid #ccc;">
+
+        <form>
+            <div style="background-color: #ffe0e0; padding: 15px; border-bottom: 2px solid #800000;">
+                <p style="color: #800000; font-weight: bold; margin: 0; padding-bottom: 5px;">Personal Data</p>
+                <p style="font-size: 1.2em; font-weight: bold; margin: 0; padding-top: 5px;">- Your Name -</p>
+            </div>
+
+            <div style="background-color: white; padding: 20px;">
+                <div style="margin-bottom: 15px;">
+                    <label for="fname" style="display: inline-block; width: 100px; font-weight: bold;">first name :</label>
+                    <input type="text" id="fname" name="fname" placeholder="Hager" style="padding: 5px; border: 1px solid #aaa;">
+                </div>
+                <div>
+                    <label for="sname" style="display: inline-block; width: 100px; font-weight: bold;">second name :</label>
+                    <input type="text" id="sname" name="sname" placeholder="Ahmed" style="padding: 5px; border: 1px solid #aaa;">
+                </div>
+            </div>
+
+            <div style="background-color: #fce4e4; padding: 20px;">
+                <div style="margin-bottom: 10px;">
+                    <label for="phone" style="display: inline-block; width: 100px;">your phone :</label>
+                    <input type="text" id="phone" name="phone" style="padding: 5px; border: 1px solid #aaa;">
+                </div>
+                <div style="margin-bottom: 10px;">
+                    <label for="email" style="display: inline-block; width: 100px;">Email :</label>
+                    <input type="email" id="email" name="email" style="padding: 5px; border: 1px solid #aaa;">
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="password" style="display: inline-block; width: 100px;">Password :</label>
+                    <input type="password" id="password" name="password" style="padding: 5px; border: 1px solid #aaa;">
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label style="display: inline-block; width: 100px;">Gender :</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">female</label>
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label style="display: inline-block; width: 100px;">favarate Color :</label>
+                    <input type="checkbox" id="red" name="color" value="Red">
+                    <label for="red">Red</label>
+                    <input type="checkbox" id="green" name="color" value="Green">
+                    <label for="green">Green</label>
+                </div>
+            </div>
+
+            <div style="background-color: #e0f0ff; padding: 20px;">
+                <label for="city-select" style="display: block; margin-bottom: 5px;">Cairo</label>
+                
+                <select id="city-select" name="city" style="padding: 5px; margin-bottom: 15px;">
+                    <option value="Cairo" selected>Cairo</option>
+                    <option value="Egypt">Egypt</option>
+                    <option value="Giza">Giza</option>
+                    <option value="Alexandria">Alexandria</option>
+                    <option value="KSA" disabled>---- Saudi Arabia ----</option>
+                    <option value="Mecca">Mecca</option>
+                    <option value="Riyadh">Riyadh</option>
+                    <option value="Madina">Madina El Monawra</option>
+                    <option value="UAE" disabled>---- UAE ----</option>
+                    <option value="AbuDhabi">Emirate of Abu Dhabi</option>
+                    <option value="Dubai">Emirate of Dubai</option>
+                    <option value="Sharjah">Emirate of Sharjah</option>
+                </select>
+
+                <input type="submit" value="Submit" style="padding: 5px 15px; border: 1px solid #000; background-color: #f0f0f0;">
+            </div>
+            
+        </form>
+    </div>
+
+</body>
+</html>
